@@ -1,6 +1,6 @@
 # Newark Warehouse Footprint Monitor
 
-An interactive map of warehouse growth in Newark, NJ, from 2016 to 2026. It covers ZIP codes **07105, 07108, 07112 and 07114**, plus neighboring warehouses in Elizabeth (07201, 07206 and 07208).
+This application is created by PlanetSapling LLC for Urban Data Response. This is a tool featuring an interactive map of warehouse growth in Newark, NJ, from 2016 to 2026. It covers ZIP codes **07105, 07108, 07112 and 07114**, plus neighboring warehouses in Elizabeth (07201, 07206 and 07208).
 
 Each warehouse is a building polygon with its name, address, size, release year and owner. Moving the year slider shows how the warehouse stock has grown.
 
